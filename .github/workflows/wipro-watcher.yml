@@ -17,6 +17,7 @@ jobs:
       - name: Check for Wipro/BGV mail
         run: python check_wipro.py
         env:
+          SENDER_DOMAINS: "bvnssumanthkonjeti05@gmail.com"
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           PUSHOVER_USER_KEY: ${{ secrets.PUSHOVER_USER_KEY }}
